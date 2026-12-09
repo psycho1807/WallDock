@@ -140,7 +140,7 @@ La version Pro 0.18.0 ajoute notamment **SmartFlow Daily** (affichage contextuel
 Une version **Pro** ajoute : mots de réveil au choix et mot personnalisé, interphone entre tablettes, écran de la tablette en direct dans Home Assistant (voir et toucher), kiosque verrouillé, administration à distance (page web + API REST), MQTT, onglets et lecteur PDF.
 
 - 📦 **Télécharger** : [WallDock-Pro-Releases](https://github.com/psycho1807/WallDock-Pro-Releases/releases/latest) — **3 jours d'essai gratuit**, sans rien payer.
-- 🔑 **Licence** (achat unique, 4,99 €, 1 clé = 3 tablettes) : [becasseau.gumroad.com/l/walldock-pro](https://becasseau.gumroad.com/l/walldock-pro)
+- 🔑 **Licence** (achat unique, 6,99 €, 1 clé = 3 tablettes) : [becasseau.gumroad.com/l/walldock-pro](https://becasseau.gumroad.com/l/walldock-pro)
 - La version gratuite reste gratuite, complète et libre ; acheter la Pro est aussi une façon de soutenir le projet.
 
 ## Jarvis aussi sur votre téléphone
