@@ -104,7 +104,7 @@ Comparaison honnête, d'après la documentation publique de [Fully Kiosk Browser
 
 | | WallDock (gratuit) | [WallDock Pro](#walldock-pro) | Fully Kiosk (licence PLUS) |
 |---|---|---|---|
-| Prix | Gratuit, libre (GPL-3.0) | 4,99 € (achat unique, 3 tablettes, 3 jours d'essai) | 8,90 € par tablette (paiement unique) |
+| Prix | Gratuit, libre (GPL-3.0) | 6,99 € (achat unique, 3 tablettes, 3 jours d'essai) | 8,90 € par tablette (paiement unique) |
 | Tableau de bord plein écran, écran toujours allumé | ✅ | ✅ | ✅ |
 | Relance au démarrage | ✅ | ✅ | ✅ |
 | Intégration HA | ✅ API native ESPHome, découverte auto, chiffrée | ✅ + MQTT | ✅ intégration officielle « Fully Kiosk Browser » |
