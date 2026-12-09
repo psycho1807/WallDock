@@ -190,7 +190,7 @@ Install the latest APK from [Releases](https://github.com/psycho1807/WallDock/re
 
  The app UI is available in English and French (it follows the tablet language).
 
-**WallDock Pro 0.18.0** also features SmartFlow Daily, on-device face-recognition greetings and optional Android French voice settings for Jarvis. It adds wake word choice and a custom wake word, intercom between tablets, the live tablet screen in Home Assistant (view and touch), locked kiosk, remote admin page + REST API, MQTT, tabs and PDF viewer. [Download](https://github.com/psycho1807/WallDock-Pro-Releases/releases/latest) (3-day free trial) · [Licence key](https://becasseau.gumroad.com/l/walldock-pro) (one-time €4.99, 3 tablets).
+**WallDock Pro 0.18.0** also features SmartFlow Daily, on-device face-recognition greetings and optional Android French voice settings for Jarvis. It adds wake word choice and a custom wake word, intercom between tablets, the live tablet screen in Home Assistant (view and touch), locked kiosk, remote admin page + REST API, MQTT, tabs and PDF viewer. [Download](https://github.com/psycho1807/WallDock-Pro-Releases/releases/latest) (3-day free trial) · [Licence key](https://becasseau.gumroad.com/l/walldock-pro) (one-time €6.99, 3 tablets).
 
 **Jarvis on your phone:** the [Jarvis card](https://github.com/psycho1807/jarvis-card) brings WallDock's animated ring to any Home Assistant dashboard — tap, speak, and Jarvis answers out loud, in the Companion app (iPhone/Android) or a browser. Install it from HACS / Marketplace as a custom repository (type *Dashboard*).
 
