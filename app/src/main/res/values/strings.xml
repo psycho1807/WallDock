@@ -253,6 +253,7 @@
     <string name="photos_folder_clear">Forget the photo folder</string>
     <string name="photos_folder_unavailable">Folder picker not available on this tablet</string>
     <string name="photos_seconds">Seconds per photo</string>
+    <string name="photos_fit">Show the whole photo, without cropping (black bars may appear)</string>
     <string name="photos_none">No photo found for the screensaver (check the Immich settings or the folder)</string>
     <string name="alarm_section">Alarms</string>
     <string name="alarm_help">Alarms ring on the tablet itself, even without Home Assistant or network. From HA: actions “ajouter_reveil” (heure, jours, nom, lever_de_soleil) and “supprimer_reveil” (nom, time or “tous”).</string>

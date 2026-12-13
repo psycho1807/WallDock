@@ -214,6 +214,11 @@ class Prefs(context: Context) {
         get() = sp.getInt("photo_seconds", 15)
         set(value) = sp.edit().putInt("photo_seconds", value.coerceIn(3, 600)).apply()
 
+    /** Vrai : photo affichée en entier (bandes noires) ; faux : remplit l'écran (recadrée). */
+    var photoFit: Boolean
+        get() = sp.getBoolean("photo_fit", false)
+        set(value) = sp.edit().putBoolean("photo_fit", value).apply()
+
     /** Bouton « Calendrier » (calendriers de HA) dans le dock. */
     var calendarInDock: Boolean
         get() = sp.getBoolean("calendar_in_dock", true)

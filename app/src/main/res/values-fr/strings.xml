@@ -252,6 +252,7 @@
     <string name="photos_folder_clear">Oublier le dossier de photos</string>
     <string name="photos_folder_unavailable">Choix de dossier indisponible sur cette tablette</string>
     <string name="photos_seconds">Secondes par photo</string>
+    <string name="photos_fit">Afficher la photo entière, sans recadrage (des bandes noires peuvent apparaître)</string>
     <string name="photos_none">Aucune photo trouvée pour l’écran de veille (vérifiez les réglages Immich ou le dossier)</string>
     <string name="alarm_section">Réveils</string>
     <string name="alarm_help">Les réveils sonnent sur la tablette elle-même, même sans Home Assistant ni réseau. Depuis HA : actions « ajouter_reveil » (heure, jours, nom, lever_de_soleil) et « supprimer_reveil » (nom, heure ou « tous »).</string>

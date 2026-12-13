@@ -37,6 +37,7 @@ class SettingsActivity : Activity() {
     private lateinit var sensitivityGroup: RadioGroup
     private lateinit var haStatusText: TextView
     private lateinit var saverCheck: CheckBox
+    private lateinit var photoFitCheck: CheckBox
     private lateinit var saverField: EditText
     private lateinit var saverUrlField: EditText
     private lateinit var immichUrlField: EditText
@@ -133,6 +134,11 @@ class SettingsActivity : Activity() {
         column.addView(label(tr(R.string.photos_seconds)))
         photoSecondsField = field(prefs.photoSeconds.toString(), "15", InputType.TYPE_CLASS_NUMBER)
         column.addView(photoSecondsField)
+        photoFitCheck = CheckBox(this)
+        photoFitCheck.text = tr(R.string.photos_fit)
+        photoFitCheck.setTextColor(Color.WHITE)
+        photoFitCheck.isChecked = prefs.photoFit
+        column.addView(photoFitCheck)
         column.addView(label(tr(R.string.settings_saver_url)))
         saverUrlField = field(prefs.screensaverUrl, tr(R.string.settings_saver_url_hint), InputType.TYPE_TEXT_VARIATION_URI)
         column.addView(saverUrlField)
@@ -488,6 +494,7 @@ class SettingsActivity : Activity() {
                 prefs.immichKey = immichKeyField.text.toString().trim()
                 prefs.immichAlbum = immichAlbumField.text.toString().trim()
                 photoSecondsField.text.toString().toIntOrNull()?.let { prefs.photoSeconds = it }
+                prefs.photoFit = photoFitCheck.isChecked
                 zoomField.text.toString().toIntOrNull()?.let { prefs.zoom = it }
                 prefs.startOnBoot = bootCheck.isChecked
                 prefs.listenScreenOff = listenOffCheck.isChecked
