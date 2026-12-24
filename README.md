@@ -1,6 +1,3 @@
-## 🔑 Licence Pro
-Les fonctionnalités Pro (wake words, intercom, écran distant, kiosque complet…) nécessitent une licence disponible ici :  
-👉 [WallDock Pro sur Gumroad](https://becasseau.gumroad.com/l/walldock-pro) — €6,99 · 1 clé = 3 tablettes · essai gratuit 3 jours
 # WallDock
 
 **Transformez votre tablette Android en tableau de bord mural Home Assistant, avec Jarvis intégré.**
@@ -125,7 +122,7 @@ Comparaison honnête, d'après la documentation publique de [Fully Kiosk Browser
 | Écran de la tablette visible et commandable depuis HA | capture seulement | ✅ en direct, clics et gestes | ✅ capture ; commande à distance via Fully Remote Admin |
 | Distribution | GitHub / Obtainium (Play Store prévu) | GitHub / Obtainium (Play Store prévu) | Play Store et site officiel |
 
-En résumé : si vous voulez un écran mural Home Assistant avec un assistant vocal, gratuit, WallDock est fait pour ça. Si vous avez besoin d'un verrouillage strict (tablette en accès public), d'administration à distance ou d'onglets, **[WallDock Pro](#walldock-pro)** les apporte (avec en plus l'interphone entre tablettes et l'écran de la tablette commandable depuis HA) ; d'ici là, Fully reste la référence.
+En résumé : si vous voulez un écran mural Home Assistant avec un assistant vocal, gratuit, WallDock est fait pour ça. Si vous avez besoin d'un verrouillage strict (tablette en accès public), d'administration à distance ou d'onglets, **[WallDock Pro](#walldock-pro)** les apporte (avec en plus l'interphone entre tablettes et l'écran de la tablette commandable depuis HA).
 
 ## WallDock Pro
 
